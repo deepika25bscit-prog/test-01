@@ -1,0 +1,24 @@
+public class SampleProgram {
+    public static void main(String[] args) {
+        // 1. Print a simple message
+        System.out.println("Hello, World!");
+
+        // 2. Declare variables and perform a calculation
+        int a = 10;
+        int b = 20;
+        int sum = addNumbers(a, b);
+        System.out.println("Sum of " + a + " and " + b + " is: " + sum);
+
+        // 3. Loop through an array
+        String[] languages = {"Java", "Python", "C++"};
+        System.out.println("Languages list:");
+        for (String lang : languages) {
+            System.out.println("- " + lang);
+        }
+    }
+
+    // A helper method to add two numbers
+    public static int addNumbers(int num1, int num2) {
+        return num1 + num2;
+    }
+}
